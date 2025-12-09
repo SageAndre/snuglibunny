@@ -1,0 +1,2 @@
+# Set the default file to load in a directory
+DirectoryIndex index.php

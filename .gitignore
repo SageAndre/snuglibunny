@@ -1,0 +1,10 @@
+# Ignore actual credentials
+_includes/db.php
+images/uploads/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Optional: Ignore user uploads if you don't want them in the repo
+# images/uploads/
